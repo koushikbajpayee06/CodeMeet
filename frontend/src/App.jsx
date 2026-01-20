@@ -9,8 +9,13 @@ function App() {
     <>
       <h1>Welcome to the App</h1>
       <SignedOut>
-          <SignInButton mode='modal'/>
+          <SignInButton mode='modal'>
+            <button className=''>
+              Login
+            </button>
+          </SignInButton>
       </SignedOut>
+      
       <SignedIn>
         <SignOutButton/>
       </SignedIn>
